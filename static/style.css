@@ -1,0 +1,79 @@
+:root {
+    --bg-page: hsl(170 100% 1%);
+    --title-color: hsl(171 94% 90%);
+
+    --bg-card: var(--bg-page);
+    --bg-cards: hsl(170 100% 1%);
+    --bg-around-cards: var(--bg-page);
+
+    --border: hsl(173 38% 23%);
+    --border-hover: hsl(173 38% 30%);
+
+    --bg-footer: #2e2e2e;
+}
+
+body {
+    background-color: var(--bg-page);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+p, h1, h2, h3 {
+    color: var(--title-color);
+}
+
+header {
+    display: flex;
+    margin-top: 30px;
+    align-items: center;
+}
+
+.header-wrapper {
+    display: flex;
+    margin-top: 30px;
+    flex-direction: column;
+    align-items: center;
+    width: 700px;
+}
+
+main {
+    width: 100%;
+    max-width: 1100px;
+    padding: 20px;
+    background-color: var(--bg-around-cards);
+}
+
+main h3 {
+    margin-left: 50px;
+}
+.cards {
+    margin: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    align-items: center;
+    background-color: var(--bg-cards);
+}
+
+.card {
+    flex: 0 0 calc(50% - 50px);
+    height: 400px;
+    border: 2px solid var(--border);
+    border-radius: 37px;
+    background-color: var(--bg-card);
+}
+
+.card:hover {
+    border: 2px solid var(--border-hover);
+}
+
+footer {
+    margin-top: auto; /* Duwt de footer naar de bodem van de pagina */
+    padding: 20px;
+    color: var(--title-color);
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
